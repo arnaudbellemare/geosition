@@ -8,7 +8,7 @@ version = "4.9.1"
 description = "Generative Engine Optimization toolkit — make websites visible to AI search engines"
 readme = "README.md"
 license = {file = "LICENSE"}
-requires-python = ">=3.9"
+requires-python = ">=3.9.2"
 authors = [
     {name = "Arnaud Bellemare", email = "asapbellemare@gmail.com"},
 ]
@@ -73,7 +73,8 @@ embedding = [
     "sentence-transformers>=2.2.0,<6.0",
 ]
 storage = [
-    "boto3>=1.28.0,<2.0",
+    # Boto3 on Python 3.9 requires urllib3<1.27, conflicting with our urllib3 2.x minimum.
+    "boto3>=1.28.0,<2.0; python_version >= '3.10'",
 ]
 llm = [
     "openai>=1.0.0,<3.0",

@@ -25,6 +25,8 @@ The report includes a readiness score, a breakdown of checks, and suggested next
 
 > Prefer to inspect the source first? Clone this repository and install with `python -m pip install -e ".[dev]"`.
 
+Core auditing supports Python 3.9.2+. Optional S3/Fil One storage (`geosition[storage]`) requires Python 3.10+ so Boto3 can use urllib3 2.x.
+
 ## AI commerce readiness
 
 Inspect one public product or service page for observable commerce signals:
